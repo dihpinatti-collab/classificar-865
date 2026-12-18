@@ -2,7 +2,7 @@
 
 Classifica a **consulta 865 do Sistema MA** (Revenda e Insumos) pelas Regras Fiscais de PIS/COFINS e monta as tabelas dinâmicas de análise de crédito, com um clique.
 
-**[⬇️ Baixar o Evox865.exe](https://github.com/dihpinatti-collab/classificar-865/releases/latest/download/Evox865.exe)**
+**[⬇️ Baixar o Classificar865.exe](https://github.com/dihpinatti-collab/classificar-865/releases/latest/download/Classificar865.exe)**
 
 ---
 
@@ -74,7 +74,7 @@ Sem internet, ele funciona normalmente com a última versão baixada e avisa em 
 
 ## Desinstalar
 
-Em **Configurações → Aplicativos → Aplicativos instalados**, procure **Classificar 865** e clique em **Desinstalar**. Confirme com **S** na janela que aparecer. Saem o programa, os atalhos e a tabela de regras. Ficam só os arquivos de log, para o suporte, em `%LOCALAPPDATA%\Evox865\logs`. Suas planilhas não são tocadas.
+Em **Configurações → Aplicativos → Aplicativos instalados**, procure **Classificar 865** e clique em **Desinstalar**. Confirme com **S** na janela que aparecer. Saem o programa, os atalhos e a tabela de regras. Ficam só os arquivos de log, para o suporte, em `%LOCALAPPDATA%\Classificar865\logs`. Suas planilhas não são tocadas.
 
 ---
 
@@ -87,7 +87,7 @@ Em **Configurações → Aplicativos → Aplicativos instalados**, procure **Cla
 | *"Excel de mesa não encontrado"* e o resultado saiu **sem as abas de análise** | Instale o Microsoft Excel e rode de novo. |
 | *"A planilha não parece a consulta 865 do MA"* | Confira se exportou a **consulta 865** do Sistema MA, e não outra. |
 | *"Não consegui gravar… está aberto no Excel?"* | Feche no Excel o arquivo `- classificada.xlsx` e rode de novo. |
-| O antivírus bloqueou o programa | Peça à sua equipe de TI para liberar o `Evox865.exe` (fica em `%LOCALAPPDATA%\Programs\Evox865`). |
+| O antivírus bloqueou o programa | Peça à sua equipe de TI para liberar o `Classificar865.exe` (fica em `%LOCALAPPDATA%\Programs\Classificar865`). |
 | Algum item ficou **sem regra** | É um NCM que a tabela de regras ainda não cobre. Confira esse item pela descrição. |
 
 ---
