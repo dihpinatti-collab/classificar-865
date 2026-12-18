@@ -41,7 +41,7 @@ Não é preciso instalar mais nada.
 2. **Abra** o arquivo baixado com dois cliques (ele fica na pasta `Downloads`). Na primeira vez, o Windows pode mostrar o aviso *"O Windows protegeu o computador"*:
    - clique em **Mais informações**;
    - depois em **Executar assim mesmo**.
-3. O programa **se instala sozinho** e mostra **`[OK] Instalado`**. Na mesma janela ele já baixa a tabela de regras e pede a planilha 865, se você quiser usar agora.
+3. O programa **se instala sozinho** e avisa **Instalado**. Em seguida abre a janela do programa, já pronta para usar.
 
 Pronto: aparece o atalho **Classificar 865** na Área de Trabalho e no Menu Iniciar. Daqui em diante, **use sempre o atalho**. O arquivo baixado pode ir para a lixeira.
 
@@ -52,9 +52,11 @@ Pronto: aparece o atalho **Classificar 865** na Área de Trabalho e no Menu Inic
 1. No Sistema MA, **exporte a consulta 865** em Excel, do jeito de sempre.
 2. **Feche** essa planilha no Excel, se ela estiver aberta.
 3. **Arraste** a planilha 865 para cima do atalho **Classificar 865** na Área de Trabalho.
-   *Ou abra o atalho (Área de Trabalho ou Menu Iniciar) e escolha a planilha na janela que aparecer.*
-4. **Aguarde.** Uma janela preta mostra o andamento. Leva de 1 a 3 minutos, conforme o tamanho da 865.
-5. Quando aparecer **`[OK] Pronto!`**, pressione **Enter** para fechar.
+   *Ou abra o atalho (Área de Trabalho ou Menu Iniciar), clique em **Escolher planilha…** e depois em **Classificar**.*
+4. **Aguarde.** A janela mostra as 4 etapas e o tempo. A última pode levar até 10 minutos: **não feche a janela**.
+5. Quando aparecer **Pronto!**, clique em **Abrir resultado** (ou **Abrir pasta**). Para outra planilha, **Classificar outra**.
+
+Se der erro, a janela diz o que houve e o que fazer; o botão **Abrir log** mostra o detalhe para o suporte.
 
 O resultado fica **na mesma pasta da planilha original**, com o nome:
 
