@@ -38,12 +38,12 @@ Não é preciso instalar mais nada.
 ## Instalação (uma vez só)
 
 1. **Baixe** o programa pelo link no topo da página.
-2. **Mova** o `Evox865.exe` para uma pasta sua, por exemplo `Documentos\Classificar 865`.
-3. **Abra** o programa com dois cliques. Na primeira vez, o Windows pode mostrar o aviso *"O Windows protegeu o computador"*:
+2. **Abra** o arquivo baixado com dois cliques (ele fica na pasta `Downloads`). Na primeira vez, o Windows pode mostrar o aviso *"O Windows protegeu o computador"*:
    - clique em **Mais informações**;
    - depois em **Executar assim mesmo**.
+3. O programa **se instala sozinho** e mostra **`[OK] Instalado`**. Na mesma janela ele já baixa a tabela de regras e pede a planilha 865, se você quiser usar agora.
 
-Na primeira abertura o programa baixa sozinho a tabela de regras. Pronto: está instalado.
+Pronto: aparece o atalho **Classificar 865** na Área de Trabalho e no Menu Iniciar. Daqui em diante, **use sempre o atalho**. O arquivo baixado pode ir para a lixeira.
 
 ---
 
@@ -51,10 +51,10 @@ Na primeira abertura o programa baixa sozinho a tabela de regras. Pronto: está 
 
 1. No Sistema MA, **exporte a consulta 865** em Excel, do jeito de sempre.
 2. **Feche** essa planilha no Excel, se ela estiver aberta.
-3. **Arraste** a planilha 865 para cima do `Evox865.exe`.
-   *Ou abra o programa com dois cliques e escolha a planilha na janela que aparecer.*
+3. **Arraste** a planilha 865 para cima do atalho **Classificar 865** na Área de Trabalho.
+   *Ou abra o atalho (Área de Trabalho ou Menu Iniciar) e escolha a planilha na janela que aparecer.*
 4. **Aguarde.** Uma janela preta mostra o andamento. Leva de 1 a 3 minutos, conforme o tamanho da 865.
-5. Quando aparecer **`[OK] 865 classificada`**, pressione **Enter** para fechar.
+5. Quando aparecer **`[OK] Pronto!`**, pressione **Enter** para fechar.
 
 O resultado fica **na mesma pasta da planilha original**, com o nome:
 
@@ -72,6 +72,12 @@ Sem internet, ele funciona normalmente com a última versão baixada e avisa em 
 
 ---
 
+## Desinstalar
+
+Em **Configurações → Aplicativos → Aplicativos instalados**, procure **Classificar 865** e clique em **Desinstalar**. Confirme com **S** na janela que aparecer. Saem o programa, os atalhos e a tabela de regras. Ficam só os arquivos de log, para o suporte, em `%LOCALAPPDATA%\Evox865\logs`. Suas planilhas não são tocadas.
+
+---
+
 ## Problemas comuns
 
 | O que aparece | O que fazer |
@@ -81,7 +87,7 @@ Sem internet, ele funciona normalmente com a última versão baixada e avisa em 
 | *"Excel de mesa não encontrado"* e o resultado saiu **sem as abas de análise** | Instale o Microsoft Excel e rode de novo. |
 | *"A planilha não parece a consulta 865 do MA"* | Confira se exportou a **consulta 865** do Sistema MA, e não outra. |
 | *"Não consegui gravar… está aberto no Excel?"* | Feche no Excel o arquivo `- classificada.xlsx` e rode de novo. |
-| O antivírus bloqueou o programa | Peça à sua equipe de TI para liberar o `Evox865.exe`. |
+| O antivírus bloqueou o programa | Peça à sua equipe de TI para liberar o `Evox865.exe` (fica em `%LOCALAPPDATA%\Programs\Evox865`). |
 | Algum item ficou **sem regra** | É um NCM que a tabela de regras ainda não cobre. Confira esse item pela descrição. |
 
 ---
@@ -89,3 +95,7 @@ Sem internet, ele funciona normalmente com a última versão baixada e avisa em 
 ## Privacidade
 
 Tudo roda **no seu computador**. Nenhuma planilha sua é enviada para a internet: o programa só **baixa** as atualizações.
+
+---
+
+<sub>Programa criado por Diego Pinatti e colaboradores.</sub>
